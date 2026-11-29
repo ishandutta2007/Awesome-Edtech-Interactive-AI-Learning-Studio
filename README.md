@@ -123,6 +123,8 @@ Below is a comprehensive collection of active open-source repositories for self-
 - **[Ekko Studio (`EKKOLearnAI/ekko-studio`)](https://github.com/EKKOLearnAI/ekko-studio)** 🤖 [![GitHub_Stars](https://img.shields.io/github/stars/EKKOLearnAI/ekko-studio?style=social&color=white)](https://github.com/EKKOLearnAI/ekko-studio/stargazers)  
   *Modern open-source interactive AI learning studio.* Designed for building AI-assisted tutoring experiences, dynamic question generation, and adaptive study workflows.
 
+
+- **[Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor)** [![Stars](https://img.shields.io/github/stars/molly554/whiteboard-ai-tutor?style=social)](https://github.com/molly554/whiteboard-ai-tutor/stargazers) — MIT-licensed animated lesson replay and drawing-protocol reference implementation; recorded examples are free, new generation needs API keys, and this is not an LMS or hosted tutoring service.
 ### 🔄 Spaced-Repetition & Memory Retention Engines
 
 - **[Logseq (`logseq/logseq`)](https://github.com/logseq/logseq)** 🧠 [![GitHub_Stars](https://img.shields.io/github/stars/logseq/logseq?style=social&color=white)](https://github.com/logseq/logseq/stargazers)  
